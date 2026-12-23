@@ -56,8 +56,8 @@ function onAppointmentSendHandler(event) {
     finished = true;
     event.completed(opts);
   }
-  // Vangnet: nooit langer dan 20 seconden laten hangen.
-  setTimeout(function () { complete({ allowEvent: true }); }, 20000);
+  // Vangnet: na 4 seconden doorlaten (Outlook toont na 5 seconden "duurt langer dan verwacht" en blokkeert dan).
+  setTimeout(function () { complete({ allowEvent: true }); }, 4000);
 
   try {
     collect(Office.context.mailbox.item, function (v) {

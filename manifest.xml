@@ -6,7 +6,7 @@
            xmlns:mailappor="http://schemas.microsoft.com/office/mailappversionoverrides/1.0"
            xsi:type="MailApp">
   <Id>818beae3-5285-472e-8b5c-226e8c4521df</Id>
-  <Version>1.0.1.0</Version>
+  <Version>1.0.2.0</Version>
   <ProviderName>Build4Performance B.V.</ProviderName>
   <DefaultLocale>nl-NL</DefaultLocale>
   <DisplayName DefaultValue="B4P Agenda-controle"/>
@@ -28,7 +28,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://build4performance.github.io/outlook-addin/commands.html?v=101"/>
+        <SourceLocation DefaultValue="https://build4performance.github.io/outlook-addin/commands.html?v=102"/>
         <RequestedHeight>250</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -65,8 +65,8 @@
       </Hosts>
       <Resources>
         <bt:Urls>
-          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://build4performance.github.io/outlook-addin/commands.html?v=101"/>
-          <bt:Url id="JSRuntime.Url" DefaultValue="https://build4performance.github.io/outlook-addin/launchevent.js?v=101"/>
+          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://build4performance.github.io/outlook-addin/commands.html?v=102"/>
+          <bt:Url id="JSRuntime.Url" DefaultValue="https://build4performance.github.io/outlook-addin/launchevent.js?v=102"/>
         </bt:Urls>
       </Resources>
     </VersionOverrides>
